@@ -2,10 +2,10 @@
 
 # 📊 Data Cleaning & Insights Project
 
-https://img.shields.io/badge/Python-3.x-blue?logo=python
-https://img.shields.io/badge/Pandas-Data%20Wrangling-150458?logo=pandas
-https://img.shields.io/badge/Seaborn-Visualization-4C72B0
-https://img.shields.io/badge/status-active-brightgreen
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Wrangling-150458?logo=pandas)
+![Seaborn](https://img.shields.io/badge/Seaborn-Visualization-4C72B0)
+![Status](https://img.shields.io/badge/status-active-brightgreen)
 
 A Python-based **data cleaning and exploratory analysis** project that takes a raw dataset, removes duplicates and inconsistencies, and automatically generates a set of visualizations to surface key patterns and insights.
 

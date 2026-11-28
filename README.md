@@ -1,5 +1,3 @@
-# Here's an expanded README for `Data-Cleaning-and-Insights-Project`, styled to match the IT Log Automation README (emoji headers, badges, code blocks, structured sections).
-
 ---
 
 # 📊 Data Cleaning & Insights Project

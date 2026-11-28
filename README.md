@@ -1,0 +1,1 @@
+# A Python data cleaning and exploratory insights project that loads a dataset, removes duplicates, and generates key visualizations including age distribution, correlation heatmaps, top categories, and revenue analysis.
